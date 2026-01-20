@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f7f1e2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="20%" r="70%">
+      <stop offset="0" stop-color="#d6b36a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#b08d57" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect x="80" y="80" width="1440" height="840" rx="44" fill="#ffffff" opacity="0.55" stroke="#b08d57" stroke-opacity="0.35" stroke-width="6"/>
+  <text x="140" y="240" font-family="Playfair Display, serif" font-size="72" fill="#1f1f1f">Gallery 4</text>
+  <text x="140" y="330" font-family="Noto Sans SC, sans-serif" font-size="40" fill="#5b5b5b">空间照片占位</text>
+  <text x="140" y="410" font-family="Noto Sans SC, sans-serif" font-size="28" fill="#7a7a7a">将此文件替换为你的照片（同名覆盖即可）</text>
+  <circle cx="1320" cy="260" r="120" fill="#f3e2b8" opacity="0.55"/>
+  <circle cx="1385" cy="315" r="70" fill="#d6b36a" opacity="0.35"/>
+</svg>

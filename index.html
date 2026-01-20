@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>疗愈中心 · Healing Center</title>
+  <meta name="description" content="白色 × 金色主题的疗愈中心网站：场地预约、工作坊与空间介绍。" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="color-strip" aria-hidden="true"></div>
+
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="回到页面顶部">
+        <div class="logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3c1.5 2.2 2.2 4.7 2.2 6.8 0 2.4-.9 4.2-2.2 5.2-1.3-1-2.2-2.8-2.2-5.2C9.8 7.7 10.5 5.2 12 3Z" stroke="rgba(176,141,87,.95)" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M6 6.2c2.4 1.2 4.3 2.9 5.4 4.7 1.2 2 .9 4.1-.1 5.6-1.6-.1-3.6-1.1-4.7-3C5.4 11.7 5.3 8.9 6 6.2Z" stroke="rgba(176,141,87,.80)" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M18 6.2c.7 2.7.6 5.5-.6 7.3-1.1 1.9-3.1 2.9-4.7 3-1-1.5-1.3-3.6-.1-5.6 1.1-1.8 3-3.5 5.4-4.7Z" stroke="rgba(176,141,87,.80)" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M4.5 16.8c2.1-.8 4.4-.9 6.6-.1 2 .7 3.4 2 3.9 3.6-1.6.7-3.7.8-5.9.1-2.2-.7-4-2-4.6-3.6Z" stroke="rgba(176,141,87,.65)" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M19.5 16.8c-.6 1.6-2.4 2.9-4.6 3.6-2.2.7-4.3.6-5.9-.1.5-1.6 1.9-2.9 3.9-3.6 2.2-.8 4.5-.7 6.6.1Z" stroke="rgba(176,141,87,.65)" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="brand-title">
+          <strong>疗愈中心 · Healing Center</strong>
+          <span>白色 × 金色 · 清晰舒适</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="#about">关于</a>
+        <a href="#spaces">场地</a>
+        <a href="#gallery">空间照片</a>
+        <a href="#workshops">工作坊</a>
+        <a href="#booking">预约</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn" href="#booking">场地预约</a>
+        <a class="btn primary" href="#workshops">查看工作坊</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="打开菜单">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 7h14M5 12h14M5 17h14" stroke="rgba(31,31,31,.82)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-label="移动端菜单">
+      <a href="#about">关于</a>
+      <a href="#spaces">场地</a>
+      <a href="#gallery">空间照片</a>
+      <a href="#workshops">工作坊</a>
+      <a href="#booking">预约</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系</a>
+      <div class="drawer-actions">
+        <a class="btn" href="#booking">场地预约</a>
+        <a class="btn primary" href="#workshops">查看工作坊</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="eyebrow">空间 · 课程 · 社群</div>
+          <h1 class="h1">一个让身心安放、课程发生的疗愈空间。</h1>
+          <p class="lead">
+            我们提供开放场地预约（团体/课程/活动），并定期举办工作坊与主题活动。
+            视觉以白色为底、金色为点缀，让信息更清楚、体验更舒服。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#booking">立即预约场地</a>
+            <a class="btn" href="#spaces">查看空间</a>
+          </div>
+
+          <p class="hint" style="margin-top:14px">下滑查看：场地类型、空间照片、工作坊与预约方式。</p>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="概览卡片">
+          <div class="hero-card-inner">
+            <div class="eyebrow eyebrow-plain">快速概览</div>
+
+            <div class="metric-row">
+              <div class="metric"><strong>多种空间</strong><span>小组 / 大厅 / 交流区</span></div>
+              <div class="metric"><strong>弹性租用</strong><span>按小时 / 半天 / 整天</span></div>
+              <div class="metric"><strong>活动支持</strong><span>设备 / 布置 / 流程</span></div>
+            </div>
+
+            <div class="quote">“我们希望每一次进入空间，都更靠近安静、清晰与真实的自己。”</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">关于中心</div>
+          <h2 class="h2">开放式疗愈中心：给课程与活动一个更好的场域</h2>
+          <p class="lead">
+            这里主要提供<strong>场地预约</strong>与<strong>工作坊活动</strong>：你可以预约空间举办团体课程、练习、分享会，
+            也可以报名参加中心定期举办的主题工作坊。
+          </p>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l9 7v11H3V10l9-7Z" stroke="rgba(176,141,87,.95)" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9 21v-7h6v7" stroke="rgba(176,141,87,.70)" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>舒服明亮</h3>
+            <p>白色基底、柔和金色点缀，适合冥想、瑜伽、呼吸练习与小型分享会。</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M7 7h10v10H7V7Z" stroke="rgba(176,141,87,.95)" stroke-width="2"/>
+                <path d="M4 12h3M17 12h3M12 4v3M12 17v3" stroke="rgba(176,141,87,.75)" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>可变配置</h3>
+            <p>地垫/椅子/投影/音响等可按活动需求配置（以你的实际设备为准）。</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21s7-4.6 7-11a4 4 0 0 0-7-2.5A4 4 0 0 0 5 10c0 6.4 7 11 7 11Z" stroke="rgba(176,141,87,.95)" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>活动支持</h3>
+            <p>提供清晰的场地规则、进出场时间与协助流程，让主办方更省心。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPACES -->
+    <section class="section" id="spaces">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">场地</div>
+          <h2 class="h2">空间类型（可替换为你的真实场地）</h2>
+          <p class="lead">我已经为你预留好照片位置：把照片放进 <code>assets/img</code> 并用同名文件替换即可。</p>
+        </div>
+
+        <div class="rooms">
+          <article class="room reveal">
+            <div class="room-media">
+              <img src="assets/img/room-a.svg" alt="Room A 照片占位" />
+            </div>
+            <div class="room-body">
+              <span class="badge">安静练习室</span>
+              <h3>Room A · 冥想/呼吸/小团体</h3>
+              <p>适合 6–12 人（示例）。可用地垫、靠垫、柔光灯；适合深度练习与小型分享。</p>
+              <div class="meta">
+                <span>容量：6–12 人</span>
+                <span>形式：地垫 / 椅子</span>
+                <span>租用：按小时</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="room reveal">
+            <div class="room-media">
+              <img src="assets/img/hall.svg" alt="Hall 照片占位" />
+            </div>
+            <div class="room-body">
+              <span class="badge">工作坊大厅</span>
+              <h3>Hall · 课程/工作坊/活动</h3>
+              <p>适合 15–50 人（示例）。支持投影、音响与可移动布置；适合讲座、团体活动与工作坊。</p>
+              <div class="meta">
+                <span>容量：15–50 人</span>
+                <span>设备：投影 / 音响</span>
+                <span>租用：半天/整天</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="room reveal">
+            <div class="room-media">
+              <img src="assets/img/lounge.svg" alt="Lounge 照片占位" />
+            </div>
+            <div class="room-body">
+              <span class="badge">小组讨论区</span>
+              <h3>Lounge · 圆圈分享/读书会</h3>
+              <p>温暖舒适的交流空间，适合圆圈分享、读书会、轻量社群聚会（示例）。</p>
+              <div class="meta">
+                <span>容量：8–18 人</span>
+                <span>形式：沙发 / 椅子</span>
+                <span>租用：按小时</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="room reveal">
+            <div class="room-media">
+              <img src="assets/img/support.svg" alt="Support area 照片占位" />
+            </div>
+            <div class="room-body">
+              <span class="badge">配套区域</span>
+              <h3>Support · 茶水/更衣/等候</h3>
+              <p>提供活动前后缓冲区（示例）：更衣、茶水、签到与等候，让体验更完整。</p>
+              <div class="meta">
+                <span>用途：签到 / 等候</span>
+                <span>时间：含在租用内</span>
+                <span>规则：保持整洁</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">空间照片</div>
+          <h2 class="h2">照片展示区（你可直接替换成真实照片）</h2>
+          <p class="lead">把你的照片放进 <code>assets/img</code>，用相同文件名替换：<code>gallery-1.jpg</code> ~ <code>gallery-6.jpg</code>（已放置占位图）。</p>
+        </div>
+
+        <div class="gallery reveal">
+          <figure class="g-item"><img src="assets/img/gallery-1.svg" alt="空间照片 1" /></figure>
+          <figure class="g-item"><img src="assets/img/gallery-2.svg" alt="空间照片 2" /></figure>
+          <figure class="g-item"><img src="assets/img/gallery-3.svg" alt="空间照片 3" /></figure>
+          <figure class="g-item"><img src="assets/img/gallery-4.svg" alt="空间照片 4" /></figure>
+          <figure class="g-item"><img src="assets/img/gallery-5.svg" alt="空间照片 5" /></figure>
+          <figure class="g-item"><img src="assets/img/gallery-6.svg" alt="空间照片 6" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKSHOPS -->
+    <section class="section" id="workshops">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">工作坊</div>
+          <h2 class="h2">近期活动（示例，可换成你的真实排期）</h2>
+          <p class="lead">如果你有固定每月排期，我也可以帮你做“活动日历版”。</p>
+        </div>
+
+        <div class="grid">
+          <article class="workshop reveal">
+            <span class="badge">主题工作坊</span>
+            <h3>呼吸与放松 · 90 分钟</h3>
+            <p>以温和练习把身体拉回当下：呼吸、觉察、放松与回家感（示例文案）。</p>
+            <div class="row"><span>时间：每周六（示例）</span><a class="btn" href="#booking">报名/咨询</a></div>
+          </article>
+
+          <article class="workshop reveal">
+            <span class="badge">团体练习</span>
+            <h3>冥想练习圈 · 60 分钟</h3>
+            <p>适合想建立稳定练习的人：短讲解 + 引导冥想 + 分享（示例）。</p>
+            <div class="row"><span>时间：每周三晚（示例）</span><a class="btn" href="#booking">报名/咨询</a></div>
+          </article>
+
+          <article class="workshop reveal">
+            <span class="badge">合作开放</span>
+            <h3>欢迎合作老师/主办方</h3>
+            <p>你可以在中心举办课程：瑜伽、身心、艺术、声音、芳疗等（示例）。</p>
+            <div class="row"><span>支持：场地 + 设备</span><a class="btn primary" href="#booking">申请场地</a></div>
+          </article>
+
+          <article class="workshop reveal">
+            <span class="badge">企业/团体</span>
+            <h3>企业团体活动（可定制）</h3>
+            <p>可提供半天/整天的团体体验：压力管理、呼吸练习、静心与团队连接（示例）。</p>
+            <div class="row"><span>形式：到场/包场</span><a class="btn" href="#contact">联系洽谈</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">预约</div>
+          <h2 class="h2">场地预约 / 工作坊报名（提交请求）</h2>
+          <p class="lead">本表单不会自动确认订单；会生成一封邮件链接 + 可复制 WhatsApp 文案，方便你发送给中心。</p>
+        </div>
+
+        <div class="booking-grid">
+          <div class="panel reveal">
+            <h3>预约规则（可替换）</h3>
+            <ul class="list" style="margin-top:10px">
+              <li><span class="check" aria-hidden="true">✓</span><span>建议提前 3–7 天预约（热门时段更早）</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>包含进出场缓冲时间（例如：前后各 15 分钟）</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>如需设备/布置/发票，请在备注中写清楚</span></li>
+            </ul>
+            <div class="panel-actions">
+              <a class="btn primary" href="#contact">直接联系中心</a>
+              <a class="btn" href="#spaces">先看场地</a>
+            </div>
+            <p class="hint" style="margin-top:12px">你可以把价格、押金、取消规则、包场方案写在这里，让页面更专业。</p>
+          </div>
+
+          <div class="panel reveal">
+            <h3>提交预约请求</h3>
+            <p class="hint" style="margin-top:-2px">点击按钮后会生成：邮件链接 + WhatsApp 文案（可复制）。</p>
+
+            <form id="bookingForm">
+              <div class="field">
+                <label for="bType">预约类型</label>
+                <select id="bType" name="type">
+                  <option value="场地预约">场地预约</option>
+                  <option value="工作坊报名">工作坊报名</option>
+                  <option value="合作申请">合作申请</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="bName">你的称呼</label>
+                <input id="bName" name="name" autocomplete="name" placeholder="例如：Joey" />
+              </div>
+
+              <div class="field">
+                <label for="bContact">联系方式</label>
+                <input id="bContact" name="contact" placeholder="WhatsApp / 邮箱 / 电话" />
+              </div>
+
+              <div class="field">
+                <label for="bSpace">场地/活动名称</label>
+                <input id="bSpace" name="space" placeholder="例如：Hall / Room A / 呼吸工作坊" />
+              </div>
+
+              <div class="field">
+                <label for="bTime">日期与时间</label>
+                <input id="bTime" name="time" placeholder="例如：2026-02-10 14:00–17:00" />
+              </div>
+
+              <div class="field">
+                <label for="bPeople">人数</label>
+                <input id="bPeople" name="people" placeholder="例如：18 人" />
+              </div>
+
+              <div class="field">
+                <label for="bNote">补充说明</label>
+                <textarea id="bNote" name="note" placeholder="需要的设备、布置、活动内容、发票需求等…"></textarea>
+              </div>
+
+              <button class="btn primary" type="submit">生成邮件 / WhatsApp 文案</button>
+              <p class="hint" id="bookingHint" style="margin-top:10px"></p>
+              <textarea id="waText" readonly style="margin-top:10px; width:100%; min-height:110px; display:none;"></textarea>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">常见问题</div>
+          <h2 class="h2">预约场地常见问题</h2>
+          <p class="lead">把问题替换成你中心最常被问到的即可。</p>
+        </div>
+
+        <div class="faq reveal">
+          <details>
+            <summary>可以提前多久预约？</summary>
+            <p>建议越早越好。热门时段（周末/晚间）通常需要更早锁定（示例）。</p>
+          </details>
+          <details>
+            <summary>设备与布置包含哪些？</summary>
+            <p>可提供地垫、椅子、投影、音响等（以实际为准）。如需特别布置请在预约说明中写清楚。</p>
+          </details>
+          <details>
+            <summary>取消或改期怎么处理？</summary>
+            <p>可在此写清楚取消政策、押金与改期规则（示例：48 小时前可改期一次）。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">联系</div>
+          <h2 class="h2">与中心取得联系</h2>
+          <p class="lead">把示例信息替换成你的真实联系方式与地址。</p>
+        </div>
+
+        <div class="split">
+          <div class="panel reveal">
+            <h3>联系方式</h3>
+            <ul class="list" style="margin-top:10px">
+              <li><span class="check" aria-hidden="true">✓</span><span><strong>WhatsApp：</strong>+60 12-345 6789（示例）</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span><strong>邮箱：</strong>hello@example.com（示例）</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span><strong>地址：</strong>吉隆坡（示例，填写完整地址）</span></li>
+            </ul>
+
+            <div class="panel-actions">
+              <a class="btn primary" href="mailto:hello@example.com?subject=%E5%9C%BA%E5%9C%B0%E9%A2%84%E7%BA%A6%E8%AF%B7%E6%B1%82&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%9C%BA%E5%9C%B0%E3%80%82">用邮箱联系</a>
+              <a class="btn" href="#booking">去预约</a>
+            </div>
+            <p class="hint" style="margin-top:12px">想加地图：把 Google Maps 的嵌入代码放在这里，或加一个“导航”按钮。</p>
+          </div>
+
+          <div class="panel reveal">
+            <h3>开放时间（示例）</h3>
+            <ul class="list" style="margin-top:10px">
+              <li><span class="check" aria-hidden="true">✓</span><span>周一至周五：10:00–20:00</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>周末：09:00–18:00（预约制）</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>节假日：以公告为准</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <div>
+          <strong class="footer-brand">疗愈中心 · Healing Center</strong><br/>
+          <span>© <span id="year"></span> All rights reserved.</span>
+        </div>
+        <div>
+          <a href="#top">回到顶部</a> · <a href="#booking">预约</a> · <a href="#workshops">工作坊</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
